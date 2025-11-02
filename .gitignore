@@ -68,3 +68,8 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+#subir cambios a git
+git add .
+git commit -m "Descripción de los cambios"
+git push
